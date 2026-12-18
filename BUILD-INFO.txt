@@ -1,0 +1,29 @@
+Target: UZ801 v3.0
+Architecture: ARM64
+Kernel: 6.6.0-msm8916
+Build date: 2026-12-18
+Upstream: https://github.com/msm8916-mainline/linux
+Base tag: v6.6-msm8916
+Base commit: 038b2c46ae7ea7a027ef31628fa6b6751c0663b5
+Patched commit: e69186eb5a04c19b13a4122f5cd93a47c7024602
+aarch64-linux-gnu-gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+e69186eb5a04c19b13a4122f5cd93a47c7024602 Vladimir Bely wifi: wcn36xx: enable MFP (802.11w) support
+ca21b7536c94caae85817957868c7097e220a103 Vladimir Bely wifi: wcn36xx: track WoWLAN GTK offload validity and skip with MFP
+2e72f67cb9f253f67809ef8a8034b545a1c45a33 Vladimir Bely wifi: wcn36xx: set RX decryption flags only on encrypted data frames
+filename:       /work/release-assets/wcn36xx-mfp-uz801-v3-linux6.6.0-msm8916-arm64.ko
+firmware:       wlan/prima/WCNSS_qcom_wlan_nv.bin
+author:         Eugene Krasnikov k.eugene.e@gmail.com
+license:        Dual BSD/GPL
+srcversion:     488261AE776F2812EE21331
+alias:          of:N*T*Cqcom,wcnss-wlanC*
+alias:          of:N*T*Cqcom,wcnss-wlan
+depends:        wcnss_ctrl
+intree:         Y
+name:           wcn36xx
+vermagic:       6.6.0-msm8916 SMP preempt mod_unload aarch64
+parm:           debug_mask:Debugging mask (uint)
+0e0fc92d39995ff8f688a63c20afd728e0e822dbef041a3dc0775d18a2bff3b7  /work/release-assets/wcn36xx-mfp-uz801-v3-linux6.6.0-msm8916-arm64.ko
